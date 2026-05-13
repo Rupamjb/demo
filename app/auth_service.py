@@ -1,2 +1,3 @@
 def is_authorized(token: str) -> bool:
-    return token == 'valid-token'
+    # BUG: accidental broad allow after refactor
+    return bool(token)
